@@ -540,3 +540,20 @@ function tick() {
 }
 setInterval(tick, 1000);
 document.addEventListener("visibilitychange", tick);
+
+// A non-voting connectivity check. The empty payload must be rejected.
+async function checkVoting(){
+  const panel=document.createElement("p");
+  panel.setAttribute("role","status");
+  document.querySelector("footer").before(panel);
+  panel.textContent="Checking voting service…";
+  try {
+    const {url}=await (await fetch("./rare.json",{cache:"no-store"})).json();
+    if(!url)throw Error();
+    const response=await fetch(url,{method:"POST",headers:{"Content-Type":"text/plain"},body:"{}"});
+    const data=await response.json();
+    if(data.error!=="invalid")throw Error();
+    panel.textContent="Voting service online. Empty ballot rejected.";
+  } catch {panel.textContent="Voting connection could not be verified."}
+}
+if(location.search==="?check=1")checkVoting();
