@@ -297,3 +297,28 @@ section p {
     transition: none !important;
   }
 }
+
+/* MRSM-inspired game colours. Footer attribution retains the VoiTYM palette. */
+body { --gold: #ffcf21; --navy: #101e44; --scarlet: #c8102e; }
+.hero { background: linear-gradient(115deg, #b70825, #dc122b 78%); }
+.hero svg circle { fill: var(--gold); }
+.hero svg path[fill="#fff4db"] { fill: white; }
+.hero button, .tile b { background: var(--gold); color: var(--navy); }
+.hero button:hover, .tile:hover b { background: #ffe270; }
+.tile b { justify-self:start; padding:5px 9px; border-radius:7px; }
+.tile:last-child { background:var(--navy); color:white; border-color:#334675; }
+.tile:last-child span { color:#e0eaff; }
+.tile:hover { border-color:var(--scarlet); }
+.dark .tile:hover { border-color:var(--gold); }
+.primary { background:var(--scarlet); color:white; }
+.dark .primary { background:var(--gold); color:var(--navy); }
+.dark .tag, .dark .back, .dark main a { color:var(--gold); }
+.bar .on { background:var(--scarlet); }
+.dark .bar .on { background:var(--gold); }
+.options button:not(:disabled):hover { box-shadow:inset 5px 0 var(--gold); }
+.reveal { border-left-color:var(--gold); }
+.creator { width:100%; font-weight:650; color:var(--ink); margin:0 0 22px; }
+.creator::before { content:""; display:block; width:54px; height:4px; margin-bottom:10px; background:linear-gradient(to right,#ce102b 33%,var(--gold) 33% 67%,#274787 67%); }
+.hero div { max-width:58%; }
+@media(max-width:450px){ .hero div{font-size:14px;max-width:60%} .hero svg{width:54%} }
+@media(max-width:360px){ .hero h1{font-size:36px} .hero div{max-width:145px} }
