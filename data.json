@@ -1,0 +1,2489 @@
+{
+  "C": [
+    [
+      "Beseri",
+      1985,
+      "Perlis",
+      "01000"
+    ],
+    [
+      "Arau",
+      2017,
+      "Perlis",
+      "02600"
+    ],
+    [
+      "PDRM Kulim",
+      1991,
+      "Kedah",
+      "09000"
+    ],
+    [
+      "Langkawi",
+      1999,
+      "Kedah",
+      "07000"
+    ],
+    [
+      "Pendang",
+      2001,
+      "Kedah",
+      "06750"
+    ],
+    [
+      "Kubang Pasu",
+      2007,
+      "Kedah",
+      "06000"
+    ],
+    [
+      "Merbok",
+      2007,
+      "Kedah",
+      "08400"
+    ],
+    [
+      "Baling",
+      2010,
+      "Kedah",
+      "09100"
+    ],
+    [
+      "Balik Pulau",
+      1982,
+      "Pulau Pinang",
+      "11000"
+    ],
+    [
+      "Transkrian",
+      2002,
+      "Pulau Pinang",
+      "14300"
+    ],
+    [
+      "Kepala Batas",
+      2007,
+      "Pulau Pinang",
+      "13200"
+    ],
+    [
+      "Bagan Datuk",
+      2021,
+      "Perak",
+      "36100"
+    ],
+    [
+      "Taiping",
+      1982,
+      "Perak",
+      "34000"
+    ],
+    [
+      "Gerik",
+      1993,
+      "Perak",
+      "33300"
+    ],
+    [
+      "Lenggong",
+      2001,
+      "Perak",
+      "33400"
+    ],
+    [
+      "Pasir Salak",
+      2003,
+      "Perak",
+      "36800"
+    ],
+    [
+      "Felda (Trolak)",
+      2008,
+      "Perak",
+      "35600"
+    ],
+    [
+      "Pengkalan Hulu",
+      2008,
+      "Perak",
+      "33100"
+    ],
+    [
+      "Parit",
+      2012,
+      "Perak",
+      "32800"
+    ],
+    [
+      "Sultan Azlan Shah",
+      2015,
+      "Perak",
+      "33020"
+    ],
+    [
+      "Pengkalan Chepa",
+      1973,
+      "Kelantan",
+      "16100"
+    ],
+    [
+      "Pasir Tumboh",
+      1987,
+      "Kelantan",
+      "16150"
+    ],
+    [
+      "Jeli",
+      2001,
+      "Kelantan",
+      "17700"
+    ],
+    [
+      "Kuala Krai",
+      2002,
+      "Kelantan",
+      "18000"
+    ],
+    [
+      "Tumpat",
+      2010,
+      "Kelantan",
+      "16200"
+    ],
+    [
+      "Kuala Terengganu",
+      1978,
+      "Terengganu",
+      "21030"
+    ],
+    [
+      "Kuala Berang",
+      1987,
+      "Terengganu",
+      "21700"
+    ],
+    [
+      "Kota Putra",
+      1998,
+      "Terengganu",
+      "22200"
+    ],
+    [
+      "Besut",
+      2004,
+      "Terengganu",
+      "22200"
+    ],
+    [
+      "ATM Bera",
+      2021,
+      "Pahang",
+      "28300"
+    ],
+    [
+      "Kuantan",
+      1974,
+      "Pahang",
+      "25250"
+    ],
+    [
+      "Muadzam Shah",
+      1995,
+      "Pahang",
+      "26700"
+    ],
+    [
+      "Tun Ghazali Shafie",
+      2002,
+      "Pahang",
+      "27200"
+    ],
+    [
+      "Bentong",
+      2009,
+      "Pahang",
+      "28700"
+    ],
+    [
+      "Tun Abdul Razak",
+      2010,
+      "Pahang",
+      "26600"
+    ],
+    [
+      "Kuala Kubu Bharu",
+      2002,
+      "Selangor",
+      "44000"
+    ],
+    [
+      "Sungai Besar",
+      2016,
+      "Selangor",
+      "45300"
+    ],
+    [
+      "Tun Ghafar Baba",
+      1981,
+      "Melaka",
+      "77000"
+    ],
+    [
+      "Terendak",
+      1983,
+      "Melaka",
+      "76200"
+    ],
+    [
+      "Alor Gajah",
+      2007,
+      "Melaka",
+      "78000"
+    ],
+    [
+      "Kuala Klawang",
+      1987,
+      "Negeri Sembilan",
+      "71600"
+    ],
+    [
+      "Serting",
+      1993,
+      "Negeri Sembilan",
+      "72100"
+    ],
+    [
+      "Gemencheh",
+      2007,
+      "Negeri Sembilan",
+      "73200"
+    ],
+    [
+      "Muar",
+      1980,
+      "Johor",
+      "84200"
+    ],
+    [
+      "Mersing",
+      2001,
+      "Johor",
+      "86800"
+    ],
+    [
+      "Tun Dr Ismail",
+      2002,
+      "Johor",
+      "82100"
+    ],
+    [
+      "Batu Pahat",
+      2002,
+      "Johor",
+      "83000"
+    ],
+    [
+      "Johor Bahru",
+      2012,
+      "Johor",
+      "81780"
+    ],
+    [
+      "Kota Kinabalu",
+      2002,
+      "Sabah",
+      "88722"
+    ],
+    [
+      "Tun Mustapha",
+      2008,
+      "Sabah",
+      "91022"
+    ],
+    [
+      "Tun Mohammad Fuad Stephens",
+      2013,
+      "Sabah",
+      "90000"
+    ],
+    [
+      "Semporna",
+      2017,
+      "Sabah",
+      "91308"
+    ],
+    [
+      "Kuching",
+      1993,
+      "Sarawak",
+      "93050"
+    ],
+    [
+      "Betong",
+      2009,
+      "Sarawak",
+      "95700"
+    ],
+    [
+      "Mukah",
+      2010,
+      "Sarawak",
+      "96400"
+    ]
+  ],
+  "Q": [
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Taiping?",
+      "a": "Perak",
+      "o": [
+        "Perak",
+        "Sarawak",
+        "Kedah",
+        "Kelantan"
+      ],
+      "e": "MRSM Taiping • 34000, Perak • Listed year 1982.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tumpat in MARA’s directory?",
+      "a": 2010,
+      "o": [
+        2007,
+        2016,
+        2010,
+        2021
+      ],
+      "e": "MRSM Tumpat • 16200, Kelantan • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kota Kinabalu in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        1998,
+        1999,
+        2002,
+        1993
+      ],
+      "e": "MRSM Kota Kinabalu • 88722, Sabah • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Bentong?",
+      "a": "Pahang",
+      "o": [
+        "Pahang",
+        "Perak",
+        "Kelantan",
+        "Sabah"
+      ],
+      "e": "MRSM Bentong • 28700, Pahang • Listed year 2009.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tun Dr Ismail?",
+      "a": "Johor",
+      "o": [
+        "Pulau Pinang",
+        "Johor",
+        "Perlis",
+        "Sabah"
+      ],
+      "e": "MRSM Tun Dr Ismail • 82100, Johor • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Roots",
+      "q": "Which congress led to MARA’s creation?",
+      "a": "Kongres Ekonomi Bumiputera",
+      "o": [
+        "Kongres Ekonomi Bumiputera",
+        "Kongres Bahasa",
+        "Kongres Belia",
+        "Kongres Pendidikan"
+      ],
+      "e": "The first Bumiputera Economic Congress passed the resolution in 1965.",
+      "s": 1
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuala Berang?",
+      "a": "Terengganu",
+      "o": [
+        "Kedah",
+        "Selangor",
+        "Terengganu",
+        "Sarawak"
+      ],
+      "e": "MRSM Kuala Berang • 21700, Terengganu • Listed year 1987.",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Tawau carry?",
+      "a": "Tun Mustapha",
+      "o": [
+        "Tun Mustapha",
+        "Tun Mohammad Fuad Stephens",
+        "Sultan Azlan Shah",
+        "Tun Ghazali Shafie"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Tawau with MRSM Tun Mustapha, Sabah.",
+      "s": 4
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Lenggong?",
+      "a": "Perak",
+      "o": [
+        "Perak",
+        "Perlis",
+        "Johor",
+        "Terengganu"
+      ],
+      "e": "MRSM Lenggong • 33400, Perak • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuala Klawang?",
+      "a": "Negeri Sembilan",
+      "o": [
+        "Sabah",
+        "Perlis",
+        "Negeri Sembilan",
+        "Kelantan"
+      ],
+      "e": "MRSM Kuala Klawang • 71600, Negeri Sembilan • Listed year 1987.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tun Mustapha?",
+      "a": "Sabah",
+      "o": [
+        "Melaka",
+        "Kedah",
+        "Kelantan",
+        "Sabah"
+      ],
+      "e": "MRSM Tun Mustapha • 91022, Sabah • Listed year 2008.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Pasir Salak?",
+      "a": "Perak",
+      "o": [
+        "Perak",
+        "Sarawak",
+        "Johor",
+        "Perlis"
+      ],
+      "e": "MRSM Pasir Salak • 36800, Perak • Listed year 2003.",
+      "s": 0
+    },
+    {
+      "t": "Culture",
+      "q": "Which MRSM core value comes between Kreatif and Patriotik in MARA’s list?",
+      "a": "Amanah",
+      "o": [
+        "Adab",
+        "Amanah",
+        "Saintifik",
+        "Independent"
+      ],
+      "e": "The initials of the five values spell SIKAP.",
+      "s": 2
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Mukah in MARA’s directory?",
+      "a": 2010,
+      "o": [
+        2009,
+        2007,
+        2010,
+        2012
+      ],
+      "e": "MRSM Mukah • 96400, Sarawak • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kepala Batas in MARA’s directory?",
+      "a": 2007,
+      "o": [
+        2007,
+        2016,
+        2012,
+        2017
+      ],
+      "e": "MRSM Kepala Batas • 13200, Pulau Pinang • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Besut in MARA’s directory?",
+      "a": 2004,
+      "o": [
+        1999,
+        2003,
+        2015,
+        2004
+      ],
+      "e": "MRSM Besut • 22200, Terengganu • Listed year 2004.",
+      "s": 0
+    },
+    {
+      "t": "Academics",
+      "q": "What does IoT mean in the Teknikal syllabus?",
+      "a": "Internet of Things",
+      "o": [
+        "Institute of Technology",
+        "Index of Tools",
+        "Input of Time",
+        "Internet of Things"
+      ],
+      "e": "Connected devices are among the engineering topics in the guide.",
+      "s": 3
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Parit",
+      "o": [
+        "Parit",
+        "Sultan Azlan Shah",
+        "ATM Bera",
+        "Semporna"
+      ],
+      "e": "Parit 2012 · Sultan Azlan Shah 2015 · Semporna 2017 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Lenggong in MARA’s directory?",
+      "a": 2001,
+      "o": [
+        2012,
+        1995,
+        2001,
+        1999
+      ],
+      "e": "MRSM Lenggong • 33400, Perak • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Gerik in MARA’s directory?",
+      "a": 1993,
+      "o": [
+        1993,
+        2004,
+        1983,
+        2001
+      ],
+      "e": "MRSM Gerik • 33300, Perak • Listed year 1993.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Merbok in MARA’s directory?",
+      "a": 2007,
+      "o": [
+        2013,
+        2016,
+        2004,
+        2007
+      ],
+      "e": "MRSM Merbok • 08400, Kedah • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tun Mohammad Fuad Stephens in MARA’s directory?",
+      "a": 2013,
+      "o": [
+        2015,
+        2004,
+        2016,
+        2013
+      ],
+      "e": "MRSM Tun Mohammad Fuad Stephens • 90000, Sabah • Listed year 2013.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Kuala Berang",
+      "o": [
+        "Kuala Berang",
+        "Transkrian",
+        "Lenggong",
+        "Tun Abdul Razak"
+      ],
+      "e": "Kuala Berang 1987 · Lenggong 2001 · Transkrian 2002 · Tun Abdul Razak 2010",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Kuching",
+      "o": [
+        "Felda (Trolak)",
+        "Sultan Azlan Shah",
+        "Semporna",
+        "Kuching"
+      ],
+      "e": "Kuching 1993 · Felda (Trolak) 2008 · Sultan Azlan Shah 2015 · Semporna 2017",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Terendak?",
+      "a": "Melaka",
+      "o": [
+        "Melaka",
+        "Johor",
+        "Kelantan",
+        "Sabah"
+      ],
+      "e": "MRSM Terendak • 76200, Melaka • Listed year 1983.",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Jasin carry?",
+      "a": "Tun Ghafar Baba",
+      "o": [
+        "Tun Abdul Razak",
+        "Tun Mohammad Fuad Stephens",
+        "Tun Dr Ismail",
+        "Tun Ghafar Baba"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Jasin with MRSM Tun Ghafar Baba, Melaka.",
+      "s": 4
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM ATM Bera?",
+      "a": "Pahang",
+      "o": [
+        "Melaka",
+        "Kedah",
+        "Perlis",
+        "Pahang"
+      ],
+      "e": "MRSM ATM Bera • 28300, Pahang • Listed year 2021.",
+      "s": 0
+    },
+    {
+      "t": "Culture",
+      "q": "Who receives the Homeroom module?",
+      "a": "All students",
+      "o": [
+        "Only prefects",
+        "Only finalists",
+        "Only Form 1",
+        "All students"
+      ],
+      "e": "The module is school-wide and has a national convention.",
+      "s": 2
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Terendak",
+      "o": [
+        "Tun Ghazali Shafie",
+        "Terendak",
+        "Betong",
+        "Arau"
+      ],
+      "e": "Terendak 1983 · Tun Ghazali Shafie 2002 · Betong 2009 · Arau 2017",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Beseri in MARA’s directory?",
+      "a": 1985,
+      "o": [
+        1981,
+        1980,
+        1985,
+        1991
+      ],
+      "e": "MRSM Beseri • 01000, Perlis • Listed year 1985.",
+      "s": 0
+    },
+    {
+      "t": "Academics",
+      "q": "When does the guide schedule Cambridge IGCSE exams?",
+      "a": "End of Form 4",
+      "o": [
+        "End of Form 3",
+        "Start of Form 5",
+        "End of Form 5",
+        "End of Form 4"
+      ],
+      "e": "The guide places IGCSE one year ahead of SPM in Form 5.",
+      "s": 3
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Gemencheh in MARA’s directory?",
+      "a": 2007,
+      "o": [
+        2015,
+        2007,
+        2002,
+        2012
+      ],
+      "e": "MRSM Gemencheh • 73200, Negeri Sembilan • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuching?",
+      "a": "Sarawak",
+      "o": [
+        "Kedah",
+        "Negeri Sembilan",
+        "Sarawak",
+        "Terengganu"
+      ],
+      "e": "MRSM Kuching • 93050, Sarawak • Listed year 1993.",
+      "s": 0
+    },
+    {
+      "t": "Academics",
+      "q": "When does Teknikal engineering science begin?",
+      "a": "Form 1",
+      "o": [
+        "Form 1",
+        "Form 4",
+        "Form 2",
+        "Form 3"
+      ],
+      "e": "The guide spans all five years from Form 1 to Form 5.",
+      "s": 3
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM PDRM Kulim in MARA’s directory?",
+      "a": 1991,
+      "o": [
+        1991,
+        1982,
+        1980,
+        2001
+      ],
+      "e": "MRSM PDRM Kulim • 09000, Kedah • Listed year 1991.",
+      "s": 0
+    },
+    {
+      "t": "Academics",
+      "q": "Which pathway integrates Cambridge’s international syllabus?",
+      "a": "IGCSE",
+      "o": [
+        "Premier",
+        "Ulul Albab",
+        "IGCSE",
+        "Teknikal"
+      ],
+      "e": "Students combine Cambridge study with the national curriculum.",
+      "s": 3
+    },
+    {
+      "t": "Academics",
+      "q": "Which programme incorporates Tahfiz al-Quran?",
+      "a": "Ulul Albab",
+      "o": [
+        "IGCSE",
+        "Ulul Albab",
+        "Teknikal",
+        "Bitara"
+      ],
+      "e": "Memorisation complements STEM and the national curriculum.",
+      "s": 3
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuala Klawang in MARA’s directory?",
+      "a": 1987,
+      "o": [
+        1987,
+        1985,
+        1991,
+        1982
+      ],
+      "e": "MRSM Kuala Klawang • 71600, Negeri Sembilan • Listed year 1987.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuala Terengganu in MARA’s directory?",
+      "a": 1978,
+      "o": [
+        1980,
+        1978,
+        1987,
+        1981
+      ],
+      "e": "MRSM Kuala Terengganu • 21030, Terengganu • Listed year 1978.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Tun Ghazali Shafie",
+      "o": [
+        "Betong",
+        "Bentong",
+        "Tun Ghazali Shafie",
+        "Mukah"
+      ],
+      "e": "Tun Ghazali Shafie 2002 · Betong 2009 · Bentong 2009 · Mukah 2010",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Johor Bahru in MARA’s directory?",
+      "a": 2012,
+      "o": [
+        2002,
+        2017,
+        2012,
+        2001
+      ],
+      "e": "MRSM Johor Bahru • 81780, Johor • Listed year 2012.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kota Putra?",
+      "a": "Terengganu",
+      "o": [
+        "Terengganu",
+        "Perak",
+        "Kedah",
+        "Perlis"
+      ],
+      "e": "MRSM Kota Putra • 22200, Terengganu • Listed year 1998.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Bentong in MARA’s directory?",
+      "a": 2009,
+      "o": [
+        2002,
+        2001,
+        2009,
+        2015
+      ],
+      "e": "MRSM Bentong • 28700, Pahang • Listed year 2009.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Alor Gajah?",
+      "a": "Melaka",
+      "o": [
+        "Selangor",
+        "Sarawak",
+        "Terengganu",
+        "Melaka"
+      ],
+      "e": "MRSM Alor Gajah • 78000, Melaka • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuala Krai in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        2010,
+        2003,
+        2002,
+        1995
+      ],
+      "e": "MRSM Kuala Krai • 18000, Kelantan • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kota Kinabalu?",
+      "a": "Sabah",
+      "o": [
+        "Sarawak",
+        "Melaka",
+        "Sabah",
+        "Pahang"
+      ],
+      "e": "MRSM Kota Kinabalu • 88722, Sabah • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Parit in MARA’s directory?",
+      "a": 2012,
+      "o": [
+        2010,
+        2017,
+        2002,
+        2012
+      ],
+      "e": "MRSM Parit • 32800, Perak • Listed year 2012.",
+      "s": 0
+    },
+    {
+      "t": "Culture",
+      "q": "What word do the five core values spell in sequence?",
+      "a": "SIKAP",
+      "o": [
+        "BIJAK",
+        "SIKAP",
+        "SIFAT",
+        "SABAR"
+      ],
+      "e": "Saintifik, Independent, Kreatif, Amanah and Patriotik give S-I-K-A-P.",
+      "s": 2
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuantan?",
+      "a": "Pahang",
+      "o": [
+        "Perak",
+        "Pulau Pinang",
+        "Pahang",
+        "Negeri Sembilan"
+      ],
+      "e": "MRSM Kuantan • 25250, Pahang • Listed year 1974.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Batu Pahat in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        2002,
+        2003,
+        2012,
+        1991
+      ],
+      "e": "MRSM Batu Pahat • 83000, Johor • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Serting?",
+      "a": "Negeri Sembilan",
+      "o": [
+        "Negeri Sembilan",
+        "Pahang",
+        "Perak",
+        "Melaka"
+      ],
+      "e": "MRSM Serting • 72100, Negeri Sembilan • Listed year 1993.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Tun Mohammad Fuad Stephens",
+      "o": [
+        "Tun Mohammad Fuad Stephens",
+        "ATM Bera",
+        "Arau",
+        "Sultan Azlan Shah"
+      ],
+      "e": "Tun Mohammad Fuad Stephens 2013 · Sultan Azlan Shah 2015 · Arau 2017 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kepala Batas?",
+      "a": "Pulau Pinang",
+      "o": [
+        "Sarawak",
+        "Pulau Pinang",
+        "Sabah",
+        "Perlis"
+      ],
+      "e": "MRSM Kepala Batas • 13200, Pulau Pinang • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Pendang?",
+      "a": "Kedah",
+      "o": [
+        "Sarawak",
+        "Kedah",
+        "Pahang",
+        "Melaka"
+      ],
+      "e": "MRSM Pendang • 06750, Kedah • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Kuantan",
+      "o": [
+        "Tumpat",
+        "Bagan Datuk",
+        "Merbok",
+        "Kuantan"
+      ],
+      "e": "Kuantan 1974 · Merbok 2007 · Tumpat 2010 · Bagan Datuk 2021",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tun Ghazali Shafie in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        2002,
+        2004,
+        2010,
+        2007
+      ],
+      "e": "MRSM Tun Ghazali Shafie • 27200, Pahang • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Sultan Azlan Shah?",
+      "a": "Perak",
+      "o": [
+        "Sarawak",
+        "Kelantan",
+        "Perlis",
+        "Perak"
+      ],
+      "e": "MRSM Sultan Azlan Shah • 33020, Perak • Listed year 2015.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Johor Bahru?",
+      "a": "Johor",
+      "o": [
+        "Sarawak",
+        "Perlis",
+        "Johor",
+        "Sabah"
+      ],
+      "e": "MRSM Johor Bahru • 81780, Johor • Listed year 2012.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tun Ghafar Baba?",
+      "a": "Melaka",
+      "o": [
+        "Terengganu",
+        "Kedah",
+        "Sabah",
+        "Melaka"
+      ],
+      "e": "MRSM Tun Ghafar Baba • 77000, Melaka • Listed year 1981.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Bagan Datuk in MARA’s directory?",
+      "a": 2021,
+      "o": [
+        2015,
+        2012,
+        2010,
+        2021
+      ],
+      "e": "MRSM Bagan Datuk • 36100, Perak • Listed year 2021.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Besut?",
+      "a": "Terengganu",
+      "o": [
+        "Pulau Pinang",
+        "Johor",
+        "Sarawak",
+        "Terengganu"
+      ],
+      "e": "MRSM Besut • 22200, Terengganu • Listed year 2004.",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "How many renamed MRSMs did Parliament’s June 2023 reply list?",
+      "a": "8",
+      "o": [
+        "10",
+        "7",
+        "8",
+        "5"
+      ],
+      "e": "The reply identified eight campuses honouring a ruler or individuals who contributed to Malaysia.",
+      "s": 4
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Arau?",
+      "a": "Perlis",
+      "o": [
+        "Kedah",
+        "Perlis",
+        "Negeri Sembilan",
+        "Pulau Pinang"
+      ],
+      "e": "MRSM Arau • 02600, Perlis • Listed year 2017.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Pasir Tumboh in MARA’s directory?",
+      "a": 1987,
+      "o": [
+        1998,
+        1981,
+        1987,
+        1983
+      ],
+      "e": "MRSM Pasir Tumboh • 16150, Kelantan • Listed year 1987.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuala Kubu Bharu in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        2003,
+        2002,
+        2013,
+        2007
+      ],
+      "e": "MRSM Kuala Kubu Bharu • 44000, Selangor • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Tumpat",
+      "o": [
+        "Tun Mohammad Fuad Stephens",
+        "Tumpat",
+        "Arau",
+        "Bagan Datuk"
+      ],
+      "e": "Tumpat 2010 · Tun Mohammad Fuad Stephens 2013 · Arau 2017 · Bagan Datuk 2021",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM PDRM Kulim?",
+      "a": "Kedah",
+      "o": [
+        "Terengganu",
+        "Kedah",
+        "Johor",
+        "Selangor"
+      ],
+      "e": "MRSM PDRM Kulim • 09000, Kedah • Listed year 1991.",
+      "s": 0
+    },
+    {
+      "t": "History",
+      "q": "Which town hosted the first MRSM?",
+      "a": "Seremban",
+      "o": [
+        "Kota Bharu",
+        "Seremban",
+        "Taiping",
+        "Kuantan"
+      ],
+      "e": "MARA traces its first MRSM to Seremban in 1972.",
+      "s": 5
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kota Putra in MARA’s directory?",
+      "a": 1998,
+      "o": [
+        2007,
+        1999,
+        2004,
+        1998
+      ],
+      "e": "MRSM Kota Putra • 22200, Terengganu • Listed year 1998.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Muadzam Shah in MARA’s directory?",
+      "a": 1995,
+      "o": [
+        1985,
+        2003,
+        1995,
+        1987
+      ],
+      "e": "MRSM Muadzam Shah • 26700, Pahang • Listed year 1995.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Lenggong",
+      "o": [
+        "Besut",
+        "Tun Mohammad Fuad Stephens",
+        "Lenggong",
+        "Tun Ghazali Shafie"
+      ],
+      "e": "Lenggong 2001 · Tun Ghazali Shafie 2002 · Besut 2004 · Tun Mohammad Fuad Stephens 2013",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Felda (Trolak)?",
+      "a": "Perak",
+      "o": [
+        "Kedah",
+        "Perak",
+        "Melaka",
+        "Selangor"
+      ],
+      "e": "MRSM Felda (Trolak) • 35600, Perak • Listed year 2008.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuala Berang in MARA’s directory?",
+      "a": 1987,
+      "o": [
+        1985,
+        1978,
+        1987,
+        1980
+      ],
+      "e": "MRSM Kuala Berang • 21700, Terengganu • Listed year 1987.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM ATM Bera in MARA’s directory?",
+      "a": 2021,
+      "o": [
+        2021,
+        2017,
+        2010,
+        2012
+      ],
+      "e": "MRSM ATM Bera • 28300, Pahang • Listed year 2021.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Taiping",
+      "o": [
+        "Sultan Azlan Shah",
+        "Kota Putra",
+        "Tun Mustapha",
+        "Taiping"
+      ],
+      "e": "Taiping 1982 · Kota Putra 1998 · Tun Mustapha 2008 · Sultan Azlan Shah 2015",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Langkawi in MARA’s directory?",
+      "a": 1999,
+      "o": [
+        1998,
+        2009,
+        1999,
+        2001
+      ],
+      "e": "MRSM Langkawi • 07000, Kedah • Listed year 1999.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tun Dr Ismail in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        1998,
+        2004,
+        2002,
+        1995
+      ],
+      "e": "MRSM Tun Dr Ismail • 82100, Johor • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Serting in MARA’s directory?",
+      "a": 1993,
+      "o": [
+        1993,
+        1999,
+        1985,
+        2003
+      ],
+      "e": "MRSM Serting • 72100, Negeri Sembilan • Listed year 1993.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kubang Pasu in MARA’s directory?",
+      "a": 2007,
+      "o": [
+        1999,
+        2013,
+        2007,
+        2008
+      ],
+      "e": "MRSM Kubang Pasu • 06000, Kedah • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Arau in MARA’s directory?",
+      "a": 2017,
+      "o": [
+        2021,
+        2017,
+        2007,
+        2010
+      ],
+      "e": "MRSM Arau • 02600, Perlis • Listed year 2017.",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Kuala Kangsar carry?",
+      "a": "Sultan Azlan Shah",
+      "o": [
+        "Tun Abdul Razak",
+        "Tun Dr Ismail",
+        "Tun Ghafar Baba",
+        "Sultan Azlan Shah"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Kuala Kangsar with MRSM Sultan Azlan Shah, Perak.",
+      "s": 4
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Balik Pulau",
+      "o": [
+        "Balik Pulau",
+        "Batu Pahat",
+        "PDRM Kulim",
+        "Sungai Besar"
+      ],
+      "e": "Balik Pulau 1982 · PDRM Kulim 1991 · Batu Pahat 2002 · Sungai Besar 2016",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Muar in MARA’s directory?",
+      "a": 1980,
+      "o": [
+        1974,
+        1978,
+        1987,
+        1980
+      ],
+      "e": "MRSM Muar • 84200, Johor • Listed year 1980.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Bagan Datuk?",
+      "a": "Perak",
+      "o": [
+        "Sarawak",
+        "Perak",
+        "Negeri Sembilan",
+        "Kelantan"
+      ],
+      "e": "MRSM Bagan Datuk • 36100, Perak • Listed year 2021.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Balik Pulau in MARA’s directory?",
+      "a": 1982,
+      "o": [
+        1982,
+        1974,
+        1987,
+        1981
+      ],
+      "e": "MRSM Balik Pulau • 11000, Pulau Pinang • Listed year 1982.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Pengkalan Chepa in MARA’s directory?",
+      "a": 1973,
+      "o": [
+        1983,
+        1981,
+        1973,
+        1974
+      ],
+      "e": "MRSM Pengkalan Chepa • 16100, Kelantan • Listed year 1973.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuala Terengganu?",
+      "a": "Terengganu",
+      "o": [
+        "Terengganu",
+        "Kedah",
+        "Melaka",
+        "Selangor"
+      ],
+      "e": "MRSM Kuala Terengganu • 21030, Terengganu • Listed year 1978.",
+      "s": 0
+    },
+    {
+      "t": "History",
+      "q": "Which Act number does MARA cite for the MRSM system?",
+      "a": 20,
+      "o": [
+        30,
+        12,
+        24,
+        20
+      ],
+      "e": "The historical account identifies the 1966 MARA Act, No. 20.",
+      "s": 5
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Kepala Batas",
+      "o": [
+        "Baling",
+        "Semporna",
+        "Tun Mohammad Fuad Stephens",
+        "Kepala Batas"
+      ],
+      "e": "Kepala Batas 2007 · Baling 2010 · Tun Mohammad Fuad Stephens 2013 · Semporna 2017",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Muar?",
+      "a": "Johor",
+      "o": [
+        "Sarawak",
+        "Negeri Sembilan",
+        "Johor",
+        "Kedah"
+      ],
+      "e": "MRSM Muar • 84200, Johor • Listed year 1980.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Pendang in MARA’s directory?",
+      "a": 2001,
+      "o": [
+        2001,
+        1995,
+        1991,
+        2010
+      ],
+      "e": "MRSM Pendang • 06750, Kedah • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Felda (Trolak)",
+      "o": [
+        "Felda (Trolak)",
+        "Johor Bahru",
+        "ATM Bera",
+        "Arau"
+      ],
+      "e": "Felda (Trolak) 2008 · Johor Bahru 2012 · Arau 2017 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Pekan carry?",
+      "a": "Tun Abdul Razak",
+      "o": [
+        "Tun Ghafar Baba",
+        "Tun Abdul Razak",
+        "Tun Mohammad Fuad Stephens",
+        "Tun Ghazali Shafie"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Pekan with MRSM Tun Abdul Razak, Pahang.",
+      "s": 4
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Pontian carry?",
+      "a": "Tun Dr Ismail",
+      "o": [
+        "Tun Ghafar Baba",
+        "Tun Dr Ismail",
+        "Sultan Azlan Shah",
+        "Tun Ghazali Shafie"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Pontian with MRSM Tun Dr Ismail, Johor.",
+      "s": 4
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Transkrian?",
+      "a": "Pulau Pinang",
+      "o": [
+        "Selangor",
+        "Pulau Pinang",
+        "Perak",
+        "Perlis"
+      ],
+      "e": "MRSM Transkrian • 14300, Pulau Pinang • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Kota Kinabalu",
+      "o": [
+        "Kota Kinabalu",
+        "Arau",
+        "Baling",
+        "Kepala Batas"
+      ],
+      "e": "Kota Kinabalu 2002 · Kepala Batas 2007 · Baling 2010 · Arau 2017",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuching in MARA’s directory?",
+      "a": 1993,
+      "o": [
+        1983,
+        2001,
+        1993,
+        1987
+      ],
+      "e": "MRSM Kuching • 93050, Sarawak • Listed year 1993.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Kuantan in MARA’s directory?",
+      "a": 1974,
+      "o": [
+        1978,
+        1974,
+        1982,
+        1985
+      ],
+      "e": "MRSM Kuantan • 25250, Pahang • Listed year 1974.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Pasir Salak in MARA’s directory?",
+      "a": 2003,
+      "o": [
+        2003,
+        2008,
+        2012,
+        2004
+      ],
+      "e": "MRSM Pasir Salak • 36800, Perak • Listed year 2003.",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Sandakan carry?",
+      "a": "Tun Mohammad Fuad Stephens",
+      "o": [
+        "Tun Mohammad Fuad Stephens",
+        "Tun Dr Ismail",
+        "Tun Ghafar Baba",
+        "Tun Ghazali Shafie"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Sandakan with MRSM Tun Mohammad Fuad Stephens, Sabah.",
+      "s": 4
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Mukah",
+      "o": [
+        "Sungai Besar",
+        "Sultan Azlan Shah",
+        "Semporna",
+        "Mukah"
+      ],
+      "e": "Mukah 2010 · Sultan Azlan Shah 2015 · Sungai Besar 2016 · Semporna 2017",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Pendang",
+      "o": [
+        "Pengkalan Hulu",
+        "Pendang",
+        "Besut",
+        "ATM Bera"
+      ],
+      "e": "Pendang 2001 · Besut 2004 · Pengkalan Hulu 2008 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Gemencheh",
+      "o": [
+        "Gemencheh",
+        "Sultan Azlan Shah",
+        "ATM Bera",
+        "Tun Abdul Razak"
+      ],
+      "e": "Gemencheh 2007 · Tun Abdul Razak 2010 · Sultan Azlan Shah 2015 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Roots",
+      "q": "When was MARA established?",
+      "a": "1 March 1966",
+      "o": [
+        "31 August 1957",
+        "1 March 1965",
+        "1 March 1966",
+        "16 September 1963"
+      ],
+      "e": "MARA was established by an Act of Parliament following the 1965 congress.",
+      "s": 1
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Jeli in MARA’s directory?",
+      "a": 2001,
+      "o": [
+        2010,
+        1995,
+        1999,
+        2001
+      ],
+      "e": "MRSM Jeli • 17700, Kelantan • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Sungai Besar",
+      "o": [
+        "Semporna",
+        "Bagan Datuk",
+        "ATM Bera",
+        "Sungai Besar"
+      ],
+      "e": "Sungai Besar 2016 · Semporna 2017 · Bagan Datuk 2021 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Batu Pahat",
+      "o": [
+        "Batu Pahat",
+        "Gemencheh",
+        "Tun Abdul Razak",
+        "Felda (Trolak)"
+      ],
+      "e": "Batu Pahat 2002 · Gemencheh 2007 · Felda (Trolak) 2008 · Tun Abdul Razak 2010",
+      "s": 0
+    },
+    {
+      "t": "Culture",
+      "q": "What is the peer group guided by a teacher adviser called?",
+      "a": "Homeroom",
+      "o": [
+        "Homeroom",
+        "Study hall",
+        "Senate",
+        "House committee"
+      ],
+      "e": "The adviser guides a group of students of the same age.",
+      "s": 3
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Kuala Klawang",
+      "o": [
+        "Kuala Klawang",
+        "Felda (Trolak)",
+        "Parit",
+        "Besut"
+      ],
+      "e": "Kuala Klawang 1987 · Besut 2004 · Felda (Trolak) 2008 · Parit 2012",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tun Mohammad Fuad Stephens?",
+      "a": "Sabah",
+      "o": [
+        "Sarawak",
+        "Perak",
+        "Pulau Pinang",
+        "Sabah"
+      ],
+      "e": "MRSM Tun Mohammad Fuad Stephens • 90000, Sabah • Listed year 2013.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Alor Gajah in MARA’s directory?",
+      "a": 2007,
+      "o": [
+        2015,
+        2001,
+        2004,
+        2007
+      ],
+      "e": "MRSM Alor Gajah • 78000, Melaka • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Baling in MARA’s directory?",
+      "a": 2010,
+      "o": [
+        2017,
+        2010,
+        2009,
+        2007
+      ],
+      "e": "MRSM Baling • 09100, Kedah • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Balik Pulau?",
+      "a": "Pulau Pinang",
+      "o": [
+        "Melaka",
+        "Kelantan",
+        "Pulau Pinang",
+        "Perak"
+      ],
+      "e": "MRSM Balik Pulau • 11000, Pulau Pinang • Listed year 1982.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Mersing?",
+      "a": "Johor",
+      "o": [
+        "Pulau Pinang",
+        "Kelantan",
+        "Selangor",
+        "Johor"
+      ],
+      "e": "MRSM Mersing • 86800, Johor • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Besut",
+      "o": [
+        "Tumpat",
+        "Tun Mohammad Fuad Stephens",
+        "ATM Bera",
+        "Besut"
+      ],
+      "e": "Besut 2004 · Tumpat 2010 · Tun Mohammad Fuad Stephens 2013 · ATM Bera 2021",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Mersing in MARA’s directory?",
+      "a": 2001,
+      "o": [
+        1995,
+        1991,
+        2001,
+        1993
+      ],
+      "e": "MRSM Mersing • 86800, Johor • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Terendak in MARA’s directory?",
+      "a": 1983,
+      "o": [
+        1985,
+        1987,
+        1978,
+        1983
+      ],
+      "e": "MRSM Terendak • 76200, Melaka • Listed year 1983.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Sultan Azlan Shah in MARA’s directory?",
+      "a": 2015,
+      "o": [
+        2008,
+        2015,
+        2012,
+        2013
+      ],
+      "e": "MRSM Sultan Azlan Shah • 33020, Perak • Listed year 2015.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Felda (Trolak) in MARA’s directory?",
+      "a": 2008,
+      "o": [
+        2001,
+        2008,
+        2016,
+        2002
+      ],
+      "e": "MRSM Felda (Trolak) • 35600, Perak • Listed year 2008.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Mukah?",
+      "a": "Sarawak",
+      "o": [
+        "Selangor",
+        "Pulau Pinang",
+        "Sarawak",
+        "Johor"
+      ],
+      "e": "MRSM Mukah • 96400, Sarawak • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Academics",
+      "q": "Which pathway names robotics and mechanical engineering together?",
+      "a": "Teknikal",
+      "o": [
+        "IGCSE",
+        "Premier",
+        "Ulul Albab",
+        "Teknikal"
+      ],
+      "e": "Both are part of Sains Kejuruteraan alongside electrical engineering and IoT.",
+      "s": 3
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Pengkalan Chepa?",
+      "a": "Kelantan",
+      "o": [
+        "Kelantan",
+        "Melaka",
+        "Pulau Pinang",
+        "Negeri Sembilan"
+      ],
+      "e": "MRSM Pengkalan Chepa • 16100, Kelantan • Listed year 1973.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Transkrian in MARA’s directory?",
+      "a": 2002,
+      "o": [
+        2004,
+        2012,
+        2002,
+        1995
+      ],
+      "e": "MRSM Transkrian • 14300, Pulau Pinang • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Muadzam Shah?",
+      "a": "Pahang",
+      "o": [
+        "Perlis",
+        "Selangor",
+        "Kelantan",
+        "Pahang"
+      ],
+      "e": "MRSM Muadzam Shah • 26700, Pahang • Listed year 1995.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Jeli",
+      "o": [
+        "Felda (Trolak)",
+        "Jeli",
+        "Tun Dr Ismail",
+        "Besut"
+      ],
+      "e": "Jeli 2001 · Tun Dr Ismail 2002 · Besut 2004 · Felda (Trolak) 2008",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Parit?",
+      "a": "Perak",
+      "o": [
+        "Selangor",
+        "Sabah",
+        "Perlis",
+        "Perak"
+      ],
+      "e": "MRSM Parit • 32800, Perak • Listed year 2012.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Sungai Besar in MARA’s directory?",
+      "a": 2016,
+      "o": [
+        2012,
+        2017,
+        2015,
+        2016
+      ],
+      "e": "MRSM Sungai Besar • 45300, Selangor • Listed year 2016.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kubang Pasu?",
+      "a": "Kedah",
+      "o": [
+        "Perlis",
+        "Perak",
+        "Kedah",
+        "Sabah"
+      ],
+      "e": "MRSM Kubang Pasu • 06000, Kedah • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Semporna?",
+      "a": "Sabah",
+      "o": [
+        "Melaka",
+        "Terengganu",
+        "Perlis",
+        "Sabah"
+      ],
+      "e": "MRSM Semporna • 91308, Sabah • Listed year 2017.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Beseri",
+      "o": [
+        "Bentong",
+        "Beseri",
+        "Langkawi",
+        "Pengkalan Hulu"
+      ],
+      "e": "Beseri 1985 · Langkawi 1999 · Pengkalan Hulu 2008 · Bentong 2009",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Langkawi?",
+      "a": "Kedah",
+      "o": [
+        "Pulau Pinang",
+        "Johor",
+        "Kedah",
+        "Terengganu"
+      ],
+      "e": "MRSM Langkawi • 07000, Kedah • Listed year 1999.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Merbok",
+      "o": [
+        "Arau",
+        "Tumpat",
+        "Tun Abdul Razak",
+        "Merbok"
+      ],
+      "e": "Merbok 2007 · Tumpat 2010 · Tun Abdul Razak 2010 · Arau 2017",
+      "s": 0
+    },
+    {
+      "t": "Academics",
+      "q": "How early can the international curriculum begin in the IGCSE pathway?",
+      "a": "13 years",
+      "o": [
+        "14 years",
+        "13 years",
+        "16 years",
+        "15 years"
+      ],
+      "e": "MARA describes entry into international study as early as age thirteen.",
+      "s": 3
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Betong in MARA’s directory?",
+      "a": 2009,
+      "o": [
+        2016,
+        2003,
+        1999,
+        2009
+      ],
+      "e": "MRSM Betong • 95700, Sarawak • Listed year 2009.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Batu Pahat?",
+      "a": "Johor",
+      "o": [
+        "Negeri Sembilan",
+        "Johor",
+        "Melaka",
+        "Sarawak"
+      ],
+      "e": "MRSM Batu Pahat • 83000, Johor • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Taiping in MARA’s directory?",
+      "a": 1982,
+      "o": [
+        1983,
+        1980,
+        1978,
+        1982
+      ],
+      "e": "MRSM Taiping • 34000, Perak • Listed year 1982.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "PDRM Kulim",
+      "o": [
+        "Tun Ghazali Shafie",
+        "Bentong",
+        "Pendang",
+        "PDRM Kulim"
+      ],
+      "e": "PDRM Kulim 1991 · Pendang 2001 · Tun Ghazali Shafie 2002 · Bentong 2009",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Jeli?",
+      "a": "Kelantan",
+      "o": [
+        "Kelantan",
+        "Selangor",
+        "Sabah",
+        "Kedah"
+      ],
+      "e": "MRSM Jeli • 17700, Kelantan • Listed year 2001.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tun Ghazali Shafie?",
+      "a": "Pahang",
+      "o": [
+        "Kelantan",
+        "Perak",
+        "Pahang",
+        "Negeri Sembilan"
+      ],
+      "e": "MRSM Tun Ghazali Shafie • 27200, Pahang • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Baling?",
+      "a": "Kedah",
+      "o": [
+        "Kedah",
+        "Perak",
+        "Melaka",
+        "Pahang"
+      ],
+      "e": "MRSM Baling • 09100, Kedah • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tun Abdul Razak in MARA’s directory?",
+      "a": 2010,
+      "o": [
+        2021,
+        2010,
+        2003,
+        2004
+      ],
+      "e": "MRSM Tun Abdul Razak • 26600, Pahang • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Culture",
+      "q": "Which course specifically covers etiquette?",
+      "a": "Kursus Adab",
+      "o": [
+        "Perkembangan Kerjaya",
+        "Program Amal Islami",
+        "Kursus Adab",
+        "Kursus Penyesuaian Diri"
+      ],
+      "e": "Adab concerns manners. MARA lists this under personal development.",
+      "s": 2
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tumpat?",
+      "a": "Kelantan",
+      "o": [
+        "Kelantan",
+        "Negeri Sembilan",
+        "Sabah",
+        "Kedah"
+      ],
+      "e": "MRSM Tumpat • 16200, Kelantan • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Betong?",
+      "a": "Sarawak",
+      "o": [
+        "Negeri Sembilan",
+        "Terengganu",
+        "Perak",
+        "Sarawak"
+      ],
+      "e": "MRSM Betong • 95700, Sarawak • Listed year 2009.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Beseri?",
+      "a": "Perlis",
+      "o": [
+        "Melaka",
+        "Perlis",
+        "Negeri Sembilan",
+        "Kelantan"
+      ],
+      "e": "MRSM Beseri • 01000, Perlis • Listed year 1985.",
+      "s": 0
+    },
+    {
+      "t": "Roots",
+      "q": "What does MARA stand for?",
+      "a": "Majlis Amanah Rakyat",
+      "o": [
+        "Majlis Amanah Rakyat",
+        "Majlis Akademik Rakyat",
+        "Majlis Amanah Raya",
+        "Majlis Amanah Remaja"
+      ],
+      "e": "The agency’s full Malay name gives the initials M-A-R-A.",
+      "s": 1
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Tun Abdul Razak",
+      "o": [
+        "Sungai Besar",
+        "Semporna",
+        "Arau",
+        "Tun Abdul Razak"
+      ],
+      "e": "Tun Abdul Razak 2010 · Sungai Besar 2016 · Semporna 2017 · Arau 2017",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuala Krai?",
+      "a": "Kelantan",
+      "o": [
+        "Perlis",
+        "Negeri Sembilan",
+        "Selangor",
+        "Kelantan"
+      ],
+      "e": "MRSM Kuala Krai • 18000, Kelantan • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "History",
+      "q": "Which year does the MARA history give for the establishment of MRSM Seremban?",
+      "a": 1972,
+      "o": [
+        1972,
+        1973,
+        1966,
+        1974
+      ],
+      "e": "The history uses 1972 for the first maktab, six years after MARA was founded.",
+      "s": 5
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Semporna in MARA’s directory?",
+      "a": 2017,
+      "o": [
+        2007,
+        2016,
+        2017,
+        2013
+      ],
+      "e": "MRSM Semporna • 91308, Sabah • Listed year 2017.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Pengkalan Hulu?",
+      "a": "Perak",
+      "o": [
+        "Sabah",
+        "Negeri Sembilan",
+        "Kedah",
+        "Perak"
+      ],
+      "e": "MRSM Pengkalan Hulu • 33100, Perak • Listed year 2008.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Gemencheh?",
+      "a": "Negeri Sembilan",
+      "o": [
+        "Sarawak",
+        "Selangor",
+        "Sabah",
+        "Negeri Sembilan"
+      ],
+      "e": "MRSM Gemencheh • 73200, Negeri Sembilan • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Gerik?",
+      "a": "Perak",
+      "o": [
+        "Perak",
+        "Sarawak",
+        "Johor",
+        "Pulau Pinang"
+      ],
+      "e": "MRSM Gerik • 33300, Perak • Listed year 1993.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Merbok?",
+      "a": "Kedah",
+      "o": [
+        "Johor",
+        "Perak",
+        "Kedah",
+        "Terengganu"
+      ],
+      "e": "MRSM Merbok • 08400, Kedah • Listed year 2007.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Pasir Tumboh?",
+      "a": "Kelantan",
+      "o": [
+        "Sabah",
+        "Kelantan",
+        "Selangor",
+        "Sarawak"
+      ],
+      "e": "MRSM Pasir Tumboh • 16150, Kelantan • Listed year 1987.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Pengkalan Hulu in MARA’s directory?",
+      "a": 2008,
+      "o": [
+        2016,
+        2008,
+        2007,
+        2015
+      ],
+      "e": "MRSM Pengkalan Hulu • 33100, Perak • Listed year 2008.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tun Ghafar Baba in MARA’s directory?",
+      "a": 1981,
+      "o": [
+        1987,
+        1982,
+        1973,
+        1981
+      ],
+      "e": "MRSM Tun Ghafar Baba • 77000, Melaka • Listed year 1981.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Sungai Besar?",
+      "a": "Selangor",
+      "o": [
+        "Sabah",
+        "Kelantan",
+        "Perak",
+        "Selangor"
+      ],
+      "e": "MRSM Sungai Besar • 45300, Selangor • Listed year 2016.",
+      "s": 0
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Kuala Kubu Bharu?",
+      "a": "Selangor",
+      "o": [
+        "Sarawak",
+        "Pulau Pinang",
+        "Selangor",
+        "Negeri Sembilan"
+      ],
+      "e": "MRSM Kuala Kubu Bharu • 44000, Selangor • Listed year 2002.",
+      "s": 0
+    },
+    {
+      "t": "Timeline",
+      "q": "Which year appears beside MRSM Tun Mustapha in MARA’s directory?",
+      "a": 2008,
+      "o": [
+        2008,
+        1998,
+        1999,
+        2001
+      ],
+      "e": "MRSM Tun Mustapha • 91022, Sabah • Listed year 2008.",
+      "s": 0
+    },
+    {
+      "t": "Names",
+      "q": "Whose name does the renamed MRSM in Lipis carry?",
+      "a": "Tun Ghazali Shafie",
+      "o": [
+        "Tun Abdul Razak",
+        "Tun Ghafar Baba",
+        "Tun Ghazali Shafie",
+        "Tun Mustapha"
+      ],
+      "e": "Parliament’s June 2023 reply pairs Lipis with MRSM Tun Ghazali Shafie, Pahang.",
+      "s": 4
+    },
+    {
+      "t": "Geography",
+      "q": "Which state is home to MRSM Tun Abdul Razak?",
+      "a": "Pahang",
+      "o": [
+        "Pahang",
+        "Selangor",
+        "Kedah",
+        "Sarawak"
+      ],
+      "e": "MRSM Tun Abdul Razak • 26600, Pahang • Listed year 2010.",
+      "s": 0
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Pengkalan Chepa",
+      "o": [
+        "Bentong",
+        "Tun Mohammad Fuad Stephens",
+        "Serting",
+        "Pengkalan Chepa"
+      ],
+      "e": "Pengkalan Chepa 1973 · Serting 1993 · Bentong 2009 · Tun Mohammad Fuad Stephens 2013",
+      "s": 0
+    },
+    {
+      "t": "Culture",
+      "q": "Where is Mini Ulul Albab listed for delivery?",
+      "a": "Outside Ulul Albab campuses",
+      "o": [
+        "Outside Ulul Albab campuses",
+        "Only in Johor",
+        "Only Ulul Albab campuses",
+        "Only in Sabah"
+      ],
+      "e": "The Mini programme extends this experience to other MRSMs.",
+      "s": 2
+    },
+    {
+      "t": "Time trial",
+      "q": "Which campus has the earliest listed year of these four?",
+      "a": "Mersing",
+      "o": [
+        "Mersing",
+        "Johor Bahru",
+        "Kota Kinabalu",
+        "Kubang Pasu"
+      ],
+      "e": "Mersing 2001 · Kota Kinabalu 2002 · Kubang Pasu 2007 · Johor Bahru 2012",
+      "s": 0
+    }
+  ],
+  "S": [
+    "https://www.mara.gov.my/en/index/mara-centre-directory/",
+    "https://www.mara.gov.my/info-mara/",
+    "https://www.mara.gov.my/bm/pendidikan/mrsm/program-perkembangan-sahsiah/",
+    "https://mrsm.mara.gov.my/mymrsm/Syarat%20dan%20Pilihan%20Program%20MRSM.pdf",
+    "https://www.parlimen.gov.my/files/jindex/pdf/JBLDN27062023.pdf#page=88",
+    "https://perpustakaan.mara.gov.my/cgi-bin/koha/opac-retrieve-file.pl?id=4e52194b3f7ea6d3394aff2ba796eb7d#page=44"
+  ]
+}

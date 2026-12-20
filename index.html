@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  /><title>Maktable • Know Your Maktab.</title
+  ><link rel="icon" href="./icon.svg" /><link
+    rel="stylesheet"
+    href="./style.css"
+  />
+  <header>
+    <button onclick="home()" class="brand">
+      <img src="./icon.svg" alt="" />Maktable</button
+    ><button id="theme" aria-label="Change colour mode" onclick="toggle()">
+      ◐</button
+    ><button onclick="help()">Help</button>
+  </header>
+  <main id="app" aria-live="polite">Opening the question bank…</main>
+  <footer>
+    <b
+      >Powered by
+      <a href="https://voitym-malaysia.irdna.chatgpt.site">VoiTYM</a>.</b
+    >
+    · V1.0 · <button onclick="help()">Privacy & rules</button>
+    <p>
+      Maktable is an independent student-led initiative under Voice of the Youth
+      Malaysia. It is not officially affiliated with or endorsed by MARA or
+      MRSM.
+    </p>
+  </footer>
+  <dialog>
+    <div id="info"></div>
+    <button class="primary" onclick="this.parentNode.close()">Got it</button>
+  </dialog>
+  <script src="./game.js"></script>
+</html>
